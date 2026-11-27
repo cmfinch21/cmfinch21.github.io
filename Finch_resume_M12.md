@@ -5,12 +5,12 @@ Phone: ***
 Email: ***  
 [LinkedIn](https://www.linkedin.com/in/claire-finch-)
 
-# Summary
-Industrial-Environmental Engineering with experience in project and people management and a strong foundation in environmental regulation, resource management, GIS, and geospatial data analytics. Currently completing an M.S. in Energy and Environmental Resource Management at the University of Connecticut, with graduate work in coastal resilience policy, regulatory permitting frameworks, and remote sensing. Currently working as a project engineer at JKMuir, LLC in the water and wastewater treatment sector, focusing on sustainability and resiliency planning, including climate resilience analysis, energy efficiency analysis, and supporting Envision certification for construction projects.
+## Summary
+Industrial-Environmental Engineer with experience in project and people management and a strong foundation in environmental regulation, resource management, GIS, and geospatial data analytics. Currently completing an M.S. in Energy and Environmental Resource Management at the University of Connecticut, with graduate work in coastal resilience policy, regulatory permitting frameworks, and remote sensing. Currently working as a project engineer at JKMuir, LLC in the water and wastewater treatment sector focusing on sustainability and resiliency planning, including climate resilience analysis, energy efficiency analysis, and supporting Envision certification for construction projects.
 
-# Education
+## Education
 
-## University of Connecticut
+### [University of Connecticut][UConn]
 
 **M.S., Energy and Environmental Resource Management**  
 (Jan 2024 - Dec 2026, expected) | GPA: 4.0 / 4.0
@@ -18,7 +18,7 @@ Industrial-Environmental Engineering with experience in project and people manag
 - Remote Sensing & Geospatial Data Analytics (RSGDA) Graduate Certificate (May 2026)
 - Geographic Information Systems (GIS) Graduate Certificate (expected Dec 2026)
 
-## Louisiana Tech University
+### [Louisiana Tech University][LATech]
 
 **B.S.E., Industrial Engineering**  
 (Sept 2017 - May 2022) |  Summa Cum Laude, GPA: 4.0 / 4.0
@@ -26,12 +26,12 @@ Industrial-Environmental Engineering with experience in project and people manag
 **B.S., Mathematics & Statistics**  
 (Jan 2018 - Aug 2022)| Summa Cum Laude, GPA: 3.98 / 4.0
 
-# Professional Experience
+## Professional Experience
 
-## JKMuir, LLC (Rocky Hill, CT)
+### [JKMuir, LLC][JKM] (Rocky Hill, CT)
 **Project Engineer** (June 2026 - Present)
 
-## Belcan Engineering (Middletown, CT) 
+### [Belcan Engineering][Belcan] (Middletown, CT) 
 
 **Senior Manager & Group Lead - Manufacturing Supply Chain** (Mar 2026 - May 2026) 
  
@@ -39,19 +39,17 @@ Industrial-Environmental Engineering with experience in project and people manag
  
 **Manufacturing Project Engineer** (Jul 2023 - Sept 2025)
 
-## GlobalFoundries (Burlington, VT)
+### [GlobalFoundries][GF] (Burlington, VT)
 
 **Industrial Engineering & Capacity Planning Intern** (Jun - Aug 2021)
  
-# Accomplishments
+## Accomplishments
 
 - **North American branch "Change Champion" award**, Belcan Engineering
 - **Summa Cum Laude**, B.S.E. Industrial Engineering and B.S. Mathematics & Statistics, Louisiana Tech University
-- **Outstanding Junior and Senior** awards while at Louisiana Tech University
-- Grew an engineering team from 5 to 14 engineers in under a year
-- Narrowed 481 candidate wards to six optimal study sites in a central Kenya GIS site suitability analysis (ArcGIS Pro)
+- **Outstanding Junior and Senior** awards, Louisiana Tech University
 
-# Professional Skills
+## Professional Skills
 - **GIS & Remote Sensing:**  
  ArcGIS, ENVI, Remote Sensing Data Processing and Analysis, Vegetation Index Classification, Supervised Land Classification, UAS applications and regulations
 - **Programming & Data:**  
@@ -64,3 +62,9 @@ Industrial-Environmental Engineering with experience in project and people manag
  Remote Sensing & Geospatial Data Analytics (RSGDA) Graduate Certificate (May 2026, UConn)   
  Geographic Information Systems (GIS) Graduate Certificate (expected Dec 2026, UConn)  
  Envision Sustainability Professional (SP) (Expected Dec 2026, ISI)
+
+[UConn]: https://meem.uconn.edu/
+[LATech]: https://www.latech.edu/engineering-science/index.php
+[JKM]: https://jkmuir.com/
+[Belcan]: https://www.belcan.com/solutions/manufacturing-and-supply-chain-solutions/
+[GF]: https://gf.com/manufacturing/burlington/
