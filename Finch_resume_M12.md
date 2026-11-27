@@ -1,5 +1,5 @@
 # Claire Finch
-![Claire Finch](Claire_caving.jpeg)  
+![Claire Finch](Claire_caving.jpg)  
 Durham, CT  
 Phone: ***  
 Email: ***  
